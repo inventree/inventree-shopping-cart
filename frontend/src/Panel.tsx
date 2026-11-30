@@ -345,6 +345,7 @@ function ShoppingCartPanel({ context }: { context: InvenTreePluginContext }) {
             value: defaultProjectCode ?? undefined
           },
           target_date: {},
+          destination: {},
           responsible: {
             filters: {
               is_active: true
